@@ -1,0 +1,148 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.pokedex-app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+header h1 {
+  text-align: center;
+  color: #ff1f1f;
+  font-size: 3rem;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px #fff;
+}
+
+/* TYPES BUTTONS */
+.types-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.type-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+  opacity: 0.7;
+}
+
+.type-btn:hover, .type-btn.active {
+  opacity: 1;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.type-btn.active { outline: 2px solid white; }
+
+/* TYPE COLORS */
+.fire { background-color: #ff421c; }
+.water { background-color: #2980ef; }
+.grass { background-color: #62b957; }
+.electric { background-color: #fac000; color: #000; }
+.poison { background-color: #994dc2; }
+.bug { background-color: #92a212; }
+.flying { background-color: #81b9ef; color: #000; }
+.normal { background-color: #9fa19f; }
+.psychic { background-color: #ef4179; }
+.fighting { background-color: #ff8000; }
+.rock { background-color: #bfa352; }
+.ground { background-color: #915121; }
+.ice { background-color: #3fd8ff; color: #000; }
+.dragon { background-color: #5061e1; }
+.ghost { background-color: #704170; }
+
+/* RESULTS GRID */
+.current-type {
+  text-align: center;
+  margin-bottom: 20px;
+  text-transform: capitalize;
+  color: #4ecdc4;
+}
+
+.pokemon-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* POKEMON CARD */
+.pokemon-card {
+  background-color: #1e1e1e;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #333;
+}
+
+.pokemon-card:hover {
+  background-color: #252525;
+  border-color: #666;
+}
+
+.pokemon-card.active {
+  border-color: #4ecdc4;
+  background-color: #252525;
+}
+
+.pokemon-card img {
+  width: 120px;
+  height: 120px;
+}
+
+.pokemon-id {
+  display: block;
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.pokemon-name {
+  text-transform: capitalize;
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.pokemon-description {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #444;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #4ecdc4;
+  font-style: italic;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.loader {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 50px;
+}
